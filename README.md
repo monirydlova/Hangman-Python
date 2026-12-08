@@ -1,5 +1,7 @@
 # Hangman – Oběšenec
 
+[English version](README.en.md)
+
 Jednoduchá konzolová hra Oběšenec (Hangman) vytvořená v jazyce Python.
 
 ## O projektu
